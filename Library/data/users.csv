@@ -1,0 +1,4 @@
+type,id,name,email,passwordHash,extra1,extra2,extra3
+LIBRARIAN,B001,Sarah Jenkins,sarah@library.edu,240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9,Morning,,
+USER,U002,Maya Lin,maya@student.edu,03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4,3,2,0.00
+USER,U001,Alex Rivera,alex@student.edu,03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4,3,0,0.00

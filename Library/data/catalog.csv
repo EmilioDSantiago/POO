@@ -1,0 +1,6 @@
+type,id,title,publisher,publicationYear,available,f1,f2,f3,f4,f5,f6,f7
+EBOOK,M004,Head First Java,O'Reilly Media,2005,true,9780596009205,Kathy Sierra,720,Programming,12.3,EPUB,https://library.edu/ebooks/head-first-java.epub
+EBOOK,M003,Introduction to Algorithms,MIT Press,2022,true,9780262046305,Thomas H. Cormen,1312,Computer Science,18.5,PDF,https://library.edu/ebooks/algorithms.pdf
+BOOK,M002,Effective Java,Addison-Wesley,2018,false,9780134685991,Joshua Bloch,416,Programming,,,
+BOOK,M001,Clean Code,Prentice Hall,2008,false,9780132350884,Robert C. Martin,464,Software Engineering,,,
+MAGAZINE,M005,National Geographic,National Geographic Society,2024,true,0027-9358,6,June,,,,
